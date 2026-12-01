@@ -57,3 +57,7 @@ To revoke access, go to **System Settings › Privacy & Security › Calendars**
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Donate
+
+https://www.paypal.com/donate/?hosted_button_id=E67KQM3NRZE6W
