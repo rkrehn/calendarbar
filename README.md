@@ -1,6 +1,9 @@
 # CalendarBar
 
-I hate the native calendar app on MacOS because it takes some time to load and doesn't offer any huge benefits for doing so. LIkewise, clicking the date on the top-right of your screen doesn't open a calendar like Windows. CalendarBar is a simple menu bar calendar for macOS. Click the calendar icon in your menu bar to see your week or month at a glance, with your events from the macOS Calendar app.
+I hate the native calendar app on MacOS because it takes some time to load and doesn't offer any huge benefits for doing so. Likewise, clicking the date on the top-right of your screen doesn't open a calendar like Windows. CalendarBar is a simple menu bar calendar for macOS. Click the calendar icon in your menu bar to see your week or month at a glance, with your events from the macOS Calendar app and it opens instantly.
+
+<img width="1852" height="1338" alt="image" src="https://github.com/user-attachments/assets/9edc0fa7-09d1-4874-a092-20cd341ffbd5" />
+
 
 ## Features
 
@@ -35,10 +38,6 @@ Go to **System Settings › General › Login Items**, click **+** and choose Ca
 | Refresh events | ⟳ button |
 | Open Calendar.app | Calendar button in the header |
 | Quit | ⏻ button |
-
-## Screenshot
-
-<img width="1852" height="1338" alt="image" src="https://github.com/user-attachments/assets/9edc0fa7-09d1-4874-a092-20cd341ffbd5" />
 
 ## Privacy
 
