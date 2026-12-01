@@ -82,6 +82,11 @@ chmod +x build.sh
 
 > Each local build gets a new ad-hoc signature, so macOS may ask for calendar access again after you rebuild.
 
+## Screenshot
+
+<img width="1852" height="1338" alt="image" src="https://github.com/user-attachments/assets/9edc0fa7-09d1-4874-a092-20cd341ffbd5" />
+
+
 ## Privacy
 
 CalendarBar only **reads** your events through Apple's EventKit framework. It never changes your calendars, and it doesn't send data anywhere or connect to the internet. Your events stay on your Mac.
