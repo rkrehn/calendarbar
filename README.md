@@ -21,7 +21,29 @@ I hate the native calendar app on MacOS because it takes some time to load and d
 
 ## Install
 
-You only need Apple's free command-line tools, not Xcode. If you don't have them, run xcode-select --install first. Then unzip CalendarBar.zip and run ./build.sh install in that folder. When macOS asks, choose Allow Full Access to your calendars.
+You only need Apple's free command-line tools, not Xcode.
+
+1. If you don't have the command-line tools, install them first:
+
+```bash
+   xcode-select --install
+```
+
+2. Download the code. Either click **Code › Download ZIP** at the top of this page and unzip it, or clone it:
+
+```bash
+   git clone https://github.com/rkrehn/calendarbar.git
+```
+
+3. Open Terminal in that folder, then build and install the app:
+
+```bash
+   cd calendarbar
+   chmod +x build.sh
+   ./build.sh install
+```
+
+4. When macOS asks, choose **Allow Full Access** to your calendars.
 
 ### Start at login
 
@@ -59,4 +81,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Donate
 
-https://www.paypal.com/donate/?hosted_button_id=E67KQM3NRZE6W
+[Donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=E67KQM3NRZE6W)
